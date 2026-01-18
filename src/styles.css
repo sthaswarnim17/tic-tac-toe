@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.game {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.status {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 10px;
+}
+
+.board-row {
+  display: flex;
+  gap: 10px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  background: white;
+  border: 3px solid #667eea;
+  border-radius: 10px;
+  font-size: 48px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #333;
+}
+
+.square:hover {
+  background: #f0f0f0;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.square:active {
+  transform: scale(0.95);
+}
+
+.game-info {
+  min-width: 200px;
+}
+
+.game-info ol {
+  list-style: none;
+  padding: 0;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.game-info li {
+  margin-bottom: 10px;
+}
+
+.history-btn {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.history-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.history-btn:active {
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .game {
+    flex-direction: column;
+    padding: 20px;
+    gap: 30px;
+  }
+
+  .square {
+    width: 80px;
+    height: 80px;
+    font-size: 36px;
+  }
+
+  .status {
+    font-size: 20px;
+  }
+
+  .game-info {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .square {
+    width: 70px;
+    height: 70px;
+    font-size: 32px;
+  }
+
+  .board-row {
+    gap: 8px;
+  }
+
+  .status {
+    font-size: 18px;
+  }
+}
