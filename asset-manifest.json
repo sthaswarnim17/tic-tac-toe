@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tic-tac-toe/static/css/main.792695e4.css",
+    "main.js": "/tic-tac-toe/static/js/main.4f6666e1.js",
+    "index.html": "/tic-tac-toe/index.html",
+    "main.792695e4.css.map": "/tic-tac-toe/static/css/main.792695e4.css.map",
+    "main.4f6666e1.js.map": "/tic-tac-toe/static/js/main.4f6666e1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.792695e4.css",
+    "static/js/main.4f6666e1.js"
+  ]
+}
