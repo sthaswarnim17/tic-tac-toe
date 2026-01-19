@@ -37,13 +37,20 @@ function Board({ squares, xIsNext, onPlay }) {
   }
 
   const winner = calculateWinner(squares);
-  const status = winner 
-    ? `Winner: ${winner}` 
-    : `Next player: ${xIsNext ? "X" : "O"}`;
+  // Logic for Draw: No winner AND no null values left in the array
+  const isDraw = !winner && !squares.includes(null);
 
+  let status;
+  if (winner) {
+    status = `Winner: ${winner}`;
+  } else if (isDraw) {
+    status = "Game Draw!";
+  } else {
+    status = `Next player: ${xIsNext ? "X" : "O"}`;
+  }
   return (
     <>
-      <div className="status">{status}</div>
+      <div className="status" style={{color: winner ? 'lightgreen' :isDraw ? '#FFD580' : 'black' }}>{status}</div>
       {[0, 1, 2].map((row) => (
         <div key={row} className="board-row">
           {squares.slice(row * 3, row * 3 + 3).map((value, col) => (
